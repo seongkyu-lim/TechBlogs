@@ -305,6 +305,10 @@ Moloco
 
 https://www.moloco.com/blogs
 
+Zipline
+
+https://zipline.fast/blog
+
 ----------
 
 지속해서 업데이트 될 예정입니다.
